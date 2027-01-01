@@ -1,1 +1,4 @@
+User-agent: *
+Allow: /
+Sitemap: https://dobichadeneg-ai.github.io/sitemap.xml
 
